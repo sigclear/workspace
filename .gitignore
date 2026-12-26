@@ -1,0 +1,4 @@
+.build/
+.sigclear/
+*.license
+.DS_Store
